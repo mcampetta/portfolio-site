@@ -67,7 +67,7 @@ export default async function Study(props: Props) {
       <p className="section-copy mt-4 max-w-3xl">{item.next}</p>
       <div className="mt-10 flex flex-wrap gap-6">
         <Link className="anchor-link" href={"/work/"+item.other+"/"}>{item.more}</Link>
-        <Link className="anchor-link" href="/#last-exhibition">Try the forensic exercise</Link>
+        <Link className="anchor-link" href="/training/last-exhibition/">Try the forensic exercise</Link>
       </div>
     </article>
   );

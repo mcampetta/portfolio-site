@@ -54,9 +54,9 @@ export const siteContent = {
   intro:
     "I build software for engineers who investigate difficult problems. My work spans AI-assisted investigations, digital forensics, mobile data extraction and low-level storage recovery. I still work at the bench, which means I get to use the tools I build and see firsthand where they fall short.",
   navigation: [
-    { label: "AI & Forensics", href: "/#investigations" },
     { label: "Lab Work", href: "/#lab-work" },
     { label: "Projects", href: "/#projects" },
+    { label: "AI & Forensics", href: "/#investigations" },
     { label: "Experience", href: "/#experience" },
     { label: "Contact", href: "/#contact" },
   ],
@@ -100,7 +100,7 @@ export const siteContent = {
       caseStudy:
         "The companion prototype site pairs a quick-start guide with The Last Exhibition, a fictional investigation. Try a short public version of the exercise in your browser.",
       tags: ["iOS", "SQLite", "Tauri", "React", "TypeScript"],
-      demo: { label: "Try the training case", href: withBasePath("/#last-exhibition") },
+      demo: { label: "Try the training case", href: withBasePath("/training/last-exhibition/") },
       images: [
         {
           src: withBasePath("/portfolio-assets/projects/ios-backup-manager/backup-ui.png"),

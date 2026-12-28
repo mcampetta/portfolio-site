@@ -113,6 +113,25 @@ export function ProjectsSection({ items, githubCta }: ProjectsSectionProps) {
         </article>
       </div>
 
+      <section id="investigations" aria-labelledby="study-title" className="mt-12 scroll-mt-24">
+        <h3 id="study-title" className="mb-5 text-2xl font-semibold text-white">AI and forensic case studies</h3>
+        <ul className="divide-y divide-white/15 border-y border-white/15">
+          {[
+            ["okb", "Ontrack Knowledgebase", "How I keep evidence tied to the right drive", "/work/okb/"],
+            ["ai-engineering", "Agent evaluation", "Why a successful run failed two checks", "/work/agent-evaluation/"],
+            ["last-exhibition", "The Last Exhibition", "Try a short iOS investigation using fictional messages", "/training/last-exhibition/"],
+          ].map(([id, title, description, href]) => (
+            <li key={id} id={id} className="scroll-mt-24">
+              <Link href={href} className="group grid grid-cols-[1fr_auto] items-center gap-x-5 gap-y-1 py-5 focus-visible:outline-2 md:grid-cols-[minmax(14rem,1fr)_2fr_auto]">
+                <span className="text-lg font-semibold text-white group-hover:text-[color:var(--color-accent)]">{title}</span>
+                <span className="col-start-1 text-[color:var(--color-text-muted)] md:col-start-2">{description}</span>
+                <span aria-hidden="true" className="col-start-2 row-start-1 text-xl text-[color:var(--color-accent)] md:col-start-3">→</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
       <aside className="mt-12 border-t border-white/10 pt-10">
         <p className="eyebrow">{githubCta.title}</p>
         <div className="mt-4 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">

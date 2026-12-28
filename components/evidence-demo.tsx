@@ -2,6 +2,33 @@
 
 import { useState } from "react";
 
+import { LightboxImage } from "@/components/lightbox-image";
+import { withBasePath } from "@/lib/site-path";
+
+const views = [
+  ["browse", "Browse", "Backup categories for the fictional device Alex’s iPhone"],
+  ["msg", "Messages", "Conversation list and the selected thread with Maya Chen"],
+  ["timeline", "Timeline", "Examiner timeline with activity by date and filters for event types"],
+];
+
+export function EvidenceDemo() {
+  const [view, setView] = useState(0);
+  const [file, , alt] = views[view];
+  return (
+    <figure className="min-w-0">
+      <LightboxImage src={withBasePath("/images/ios-demo-" + file + ".webp")} alt={alt}
+        width={1440} height={900} frameClassName="w-full overflow-hidden rounded-lg border border-white/15" imageClassName="w-full h-auto" />
+      <div role="group" aria-label="Prototype screenshots" className="mt-4 flex flex-wrap gap-2">
+        {views.map(([id, label], i) => (
+          <button type="button" key={id} aria-pressed={view === i} onClick={() => setView(i)}
+            className="rounded-full border border-white/20 px-3 py-2 text-sm text-white hover:border-white/50 aria-pressed:border-[#88d3c6] aria-pressed:text-[#88d3c6]">{label}</button>
+        ))}
+      </div>
+      <figcaption className="mt-3 text-sm text-[color:var(--color-text-muted)]">Prototype screenshots from a fictional backup. Select an image to enlarge it.</figcaption>
+    </figure>
+  );
+}
+
 const records = [
   ["Sunday · 6:15 PM", "Are we still on for lunch in Rochester tomorrow?", "Message 01 · outgoing"],
   ["Sunday · 6:19 PM", "Yes, see you at noon.", "Message 02 · incoming"],
@@ -15,7 +42,7 @@ const choices = [
   ["The sender was at the gallery at noon.", "The sender described a plan in the morning. You would need independent evidence to establish a location at noon."],
 ];
 
-export function EvidenceDemo() {
+function RecordViewer() {
   const [selected, setSelected] = useState(2);
   const [time, message, source] = records[selected];
   return (
@@ -46,18 +73,11 @@ export function Exercise() {
           <div>
             <p className="eyebrow">iOS Backup Manager · Personal project</p>
             <h4 className="mt-4 text-3xl font-semibold text-white">The Last Exhibition</h4>
-            <p className="section-copy mt-4">I built iOS Backup Manager to help examiners browse backups, inspect individual records and export selected evidence. The prototype website brings the examiner guide and training exercises together.</p>
+            <p className="section-copy mt-4">This short exercise uses a different fictional phone from the one in the screenshots. Select a message to see its sample database record.</p>
             <p className="section-copy mt-4">A witness says they met a friend for lunch in Rochester on Monday. Read the fictional messages and decide what the thread supports.</p>
 
           </div>
-          <div className="border border-white/10 bg-black/30 px-5">
-            {records.map(([time, message, source]) => (
-              <div key={source} className="border-b border-white/10 py-4 last:border-0">
-                <p className="text-xs text-[color:var(--color-accent)]">{time} · {source}</p>
-                <p className="mt-2 text-base text-white">{message}</p>
-              </div>
-            ))}
-          </div>
+          <RecordViewer />
         </div>
         <fieldset className="mt-7">
           <legend className="text-lg font-semibold text-white">Which conclusion can you defend?</legend>

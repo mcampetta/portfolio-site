@@ -96,7 +96,7 @@ export const siteContent = {
       slug: "ios-backup-manager",
       name: "iOS Backup Manager",
       summary: "I built iOS Backup Manager so an examiner can follow a message from a conversation back to its SQLite record and check how the software interpreted it.",
-      caseStudy: "The current prototype brings backup browsing, timeline review, database inspection and selective reporting into one workspace. Select a message in this simplified example to inspect its source.",
+      caseStudy: "The screenshots show how I move from a backup to a conversation or a timeline. In the separate training exercise below, you can check a witness’s account against a short message thread.",
       tags: ["Tauri", "React", "TypeScript", "SQLite"],
       images: [],
       detailTitle: "From a message to its source",

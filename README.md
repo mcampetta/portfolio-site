@@ -76,7 +76,7 @@ The homepage uses this data for curated project cards, and `app/projects/[slug]/
 
 ## Assets To Replace
 
-- `public/resume.doc`
+- `public/Martin_Campetta_Resume.pdf`
   Replace if you want a newer public resume file while keeping the current download link.
 - `public/icon.svg`
   Replace if you want a custom favicon.
@@ -104,7 +104,7 @@ The homepage uses this data for curated project cards, and `app/projects/[slug]/
 - There is no backend, API route, CMS, or database
 - Deploy the generated `out/` folder to any static host
 - GitHub Pages deployment for the `portfolio-site` repository is configured in `.github/workflows/deploy.yml`
-- Production builds use the `/portfolio-site` base path automatically for GitHub Pages
+- Cloudflare Pages builds pushes to `main` with `npm run build` and publishes `out` at the domain root. No GitHub Actions runner is needed for Cloudflare.
 
 ## Sources Used For Setup Decisions
 

@@ -19,7 +19,7 @@ export function Navbar({ items, name }: NavbarProps) {
     <header className="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[rgba(7,10,13,0.94)] backdrop-blur">
       <div className="mx-auto max-w-[104rem] px-5 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between gap-4 py-4">
-          <a className="text-sm font-semibold tracking-[0.22em] text-white uppercase" href="#hero" onClick={() => setIsOpen(false)}>
+          <a className="text-sm font-semibold tracking-[0.22em] text-white uppercase" href="/#hero" onClick={() => setIsOpen(false)}>
             {name}
           </a>
 

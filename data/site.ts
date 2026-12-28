@@ -49,19 +49,16 @@ export type Testimonial = {
 export const siteContent = {
   name: "Martin Campetta",
   siteUrl: "https://campetta.com",
-  headline: "Data Recovery Engineer | Software Engineer | R&D Solutions Architect",
+  headline: "Software & AI Engineer | Digital Forensics | Data Recovery R&D",
   heroLabel: "Portfolio",
   intro:
-    "I'm an engineer at Ontrack Data Recovery focused on solving problems across both hardware and software. My work spans board-level diagnostics, embedded device research, technician training and internal tooling built to enable data recovery in our labs across the globe.",
+    "I build software for engineers who investigate difficult problems. My work spans AI-assisted investigations, digital forensics, mobile data extraction and low-level storage recovery. I still work at the bench, which means I get to use the tools I build and see firsthand where they fall short.",
   navigation: [
-    { label: "Lab Work", href: "#lab-work" },
-    { label: "Recovery Work", href: "#recovery-practice" },
-    { label: "Guides", href: "#engineering-guides" },
-    { label: "Experience", href: "#experience" },
-    { label: "Projects", href: "#projects" },
-    { label: "Testimonials", href: "#testimonials" },
-    { label: "Focus", href: "#focus" },
-    { label: "Contact", href: "#contact" },
+    { label: "AI & Forensics", href: "/#investigations" },
+    { label: "Lab Work", href: "/#lab-work" },
+    { label: "Projects", href: "/#projects" },
+    { label: "Experience", href: "/#experience" },
+    { label: "Contact", href: "/#contact" },
   ],
   heroHighlights: [
     "Applied recovery engineering, internal software, and board-level diagnostics shaped by real failure analysis and production lab work.",
@@ -341,6 +338,14 @@ export const siteContent = {
   },
   skills: [
     {
+      title: "Applied AI Engineering",
+      copy: "I design retrieval workflows, test how agents handle missing evidence and give engineers a way to check the source of a finding.",
+    },
+    {
+      title: "Digital Forensics",
+      copy: "I build tools for examining mobile backups and teach examiners to trace decoded messages back to their database records.",
+    },
+    {
       title: "Data Recovery Engineering",
       copy: "Applied recovery work across damaged storage, mobile devices, embedded systems, and technically constrained extraction environments.",
     },
@@ -376,7 +381,7 @@ export const siteContent = {
   contact: {
     title: "Available for engineering, R&D, and recovery-focused technical roles",
     copy:
-      "For engineering, R&D, and recovery-focused roles, contact details and resume are available below.",
+      "For questions about a project or an engineering role, email me or connect on LinkedIn.",
     email: {
       label: "martin.campetta@gmail.com",
       href: "mailto:martin.campetta@gmail.com",
@@ -389,7 +394,7 @@ export const siteContent = {
       label: "github.com/mcampetta",
       href: "https://github.com/mcampetta",
     },
-    resumeHref: withBasePath("/resume.doc"),
+    resumeHref: withBasePath("/Martin_Campetta_Resume.pdf"),
   },
   footerText: "Martin Campetta. Data recovery, R&D, and software engineering portfolio.",
 } as const;

@@ -27,27 +27,21 @@ const choices = [
 
 function RecentWork() {
   return (
-    <SectionShell id="investigations" eyebrow="Recent engineering work" title="AI and digital investigations" compactTop>
+    <SectionShell id="investigations" eyebrow="Recent engineering work" title="Applied AI and digital forensics" compactTop>
       <div className="mt-8 grid gap-6 lg:grid-cols-2">
         <article id="okb" className="scroll-mt-24 border border-white/10 bg-black/30 p-6 sm:p-8">
           <p className="eyebrow">Ontrack Knowledgebase</p>
           <h3 className="mt-4 text-2xl font-semibold text-white">Which drive does the evidence describe?</h3>
-          <p className="section-copy mt-4">I work on data recovery cases and build software for the engineers who handle them. One question guided my design for the OKB investigation assistant. If two drives arrive under one job number, how do we keep a finding about one from becoming an answer about the other?</p>
-          <p className="section-copy mt-4">I designed the retrieval and review workflow around the device the engineer is asking about. The engineer can follow an answer back to its sources and review a proposed case note before approving it.</p>
-          <details className="mt-5 border-t border-white/10 pt-4">
-            <summary className="cursor-pointer font-semibold text-[color:var(--color-accent)]">How I would test a misleading citation</summary>
-            <p className="section-copy mt-3">In a fictional two-drive case, move the only record of a successful recovery from drive A to drive B. Ask the same question about A again. If the assistant still says A was recovered, the citation may point to a real record while the answer is wrong.</p>
-          </details>
+          <p className="section-copy mt-4">I work on data recovery cases and build software for the engineers who handle them. If two drives arrive under one job number, how do we keep a finding about one from becoming an answer about the other?</p>
+          <p className="section-copy mt-4">I designed the assistant to show the source behind a finding so another engineer can check the answer.</p>
+          <Link className="anchor-link mt-5 inline-block" href="/work/okb/">Read the OKB case study</Link>
         </article>
         <article id="ai-engineering" className="scroll-mt-24 border border-white/10 bg-black/30 p-6 sm:p-8">
           <p className="eyebrow">AI engineering</p>
           <h3 className="mt-4 text-2xl font-semibold text-white">The agent finished. Did the change pass?</h3>
           <p className="section-copy mt-4">I sketch the decisions on a whiteboard, work through implementation with Codex in small steps and write my own validation checks. In a separate coding-agent pilot, I used a five-line document to test a handoff between agents.</p>
           <p className="section-copy mt-4">The file matched exactly. The validator finished successfully, yet two of its twelve checks failed. The main branch had moved, and Git could read only part of the expected commit metadata.</p>
-          <details className="mt-5 border-t border-white/10 pt-4">
-            <summary className="cursor-pointer font-semibold text-[color:var(--color-accent)]">What I learned from the audit</summary>
-            <p className="section-copy mt-3">I want three separate answers from an agent. Did the check run? Did the change meet the requirements? What still needs a person to decide? Here the audit established where the branch pointed. It could not establish who moved it or why.</p>
-          </details>
+          <Link className="anchor-link mt-5 inline-block" href="/work/agent-evaluation/">Read the validation study</Link>
         </article>
       </div>
       <article id="last-exhibition" className="mt-6 scroll-mt-24 border border-white/10 bg-black/30 p-6 sm:p-8">

@@ -18,7 +18,7 @@ export function HeroSection({ content }: HeroSectionProps) {
           poster={content.heroBackgroundImage}
           aria-hidden="true"
         >
-          <source media="(prefers-reduced-motion: no-preference)" src={content.heroBackgroundVideo} type="video/mp4" />
+          <source media="(min-width: 768px) and (prefers-reduced-motion: no-preference)" src={content.heroBackgroundVideo} type="video/mp4" />
         </video>
       </div>
       <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(7,10,13,0.66)_0%,rgba(7,10,13,0.3)_38%,rgba(7,10,13,0.04)_100%)]" />
@@ -27,7 +27,7 @@ export function HeroSection({ content }: HeroSectionProps) {
       <div className="relative mx-auto max-w-[104rem]">
         <div className="fade-up max-w-5xl">
           <p className="eyebrow mb-6">{content.heroLabel}</p>
-          <h1 className="max-w-5xl text-[clamp(3.4rem,7vw,7rem)] leading-[0.9] font-semibold tracking-[-0.065em] text-white">
+          <h1 className="max-w-5xl text-[clamp(2.65rem,7vw,7rem)] leading-[0.9] font-semibold tracking-[-0.065em] text-white">
             {content.name}
           </h1>
           <p className="mt-6 max-w-4xl text-[clamp(1.15rem,2vw,1.55rem)] leading-relaxed text-[color:var(--color-text-strong)]">
@@ -42,7 +42,7 @@ export function HeroSection({ content }: HeroSectionProps) {
               className="inline-flex items-center justify-center border border-[color:var(--color-accent)] bg-[color:var(--color-accent)] px-6 py-3 text-sm font-semibold text-slate-950 transition hover:brightness-105"
               href={content.contact.resumeHref}
             >
-              Download Resume
+              Resume (PDF)
             </a>
             <a
               className="inline-flex items-center justify-center border border-[color:var(--color-border-strong)] px-6 py-3 text-sm font-semibold text-white transition hover:border-[color:var(--color-accent)] hover:text-[color:var(--color-accent)]"

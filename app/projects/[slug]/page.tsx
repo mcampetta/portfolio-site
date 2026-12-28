@@ -1,3 +1,4 @@
+import { EvidenceDemo, Exercise } from "@/components/evidence-demo";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -49,6 +50,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
 
         <article className="border-t border-white/10 pt-8">
           <div className="grid gap-4">
+            {project.slug === "ios-backup-manager" && <EvidenceDemo />}
             {project.images.map((image, index) => (
               <div key={image.src} className={`${index === 1 ? "max-w-3xl" : ""} overflow-hidden border border-white/10 bg-black/30`}>
                 <Image
@@ -130,6 +132,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
               </aside>
             </div>
           </div>
+        {project.slug === "ios-backup-manager" && <Exercise />}
         </article>
       </div>
     </section>

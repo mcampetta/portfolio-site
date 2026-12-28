@@ -95,50 +95,15 @@ export const siteContent = {
     {
       slug: "ios-backup-manager",
       name: "iOS Backup Manager",
-      summary:
-        "I built this desktop application to browse iOS backups, trace messages to their database records and export selected evidence.",
-      caseStudy:
-        "The companion prototype site pairs a quick-start guide with The Last Exhibition, a fictional investigation. Try a short public version of the exercise in your browser.",
-      tags: ["iOS", "SQLite", "Tauri", "React", "TypeScript"],
-      demo: { label: "Try the training case", href: withBasePath("/training/last-exhibition/") },
-      images: [
-        {
-          src: withBasePath("/portfolio-assets/projects/ios-backup-manager/backup-ui.png"),
-          alt: "iOS Backup Manager interface showing backup and restore workflow panels",
-        },
-        {
-          src: withBasePath("/portfolio-assets/projects/ios-backup-manager/photo-browser.png"),
-          alt: "iOS Backup Manager extraction interface showing selectable data categories and options",
-        },
-      ],
+      summary: "I built iOS Backup Manager so an examiner can follow a message from a conversation back to its SQLite record and check how the software interpreted it.",
+      caseStudy: "The current prototype brings backup browsing, timeline review, database inspection and selective reporting into one workspace. Select a message in this simplified example to inspect its source.",
+      tags: ["Tauri", "React", "TypeScript", "SQLite"],
+      images: [],
       detailTitle: "From a message to its source",
       detailPoints: [
-        "The earlier desktop interface shown here grew out of backup and restore work. The newer prototype adds an examiner view for checking how a record was interpreted.",
-        "In the prototype guide, I start with a message. Find the conversation, open the source row where available, then compare the raw timestamp with the displayed time.",
-        "For The Last Exhibition, I created a fictional phone extraction and seven questions. Participants document their sources and explain what the phone cannot tell them.",
-        "The public exercise uses rewritten messages. The full prototype and training package remain private.",
-      ],
-    },
-    {
-      slug: "ibackup-legacy",
-      name: "iBackup Legacy",
-      summary:
-        "An earlier generation of iBackup focused on browsing, extracting, and restoring mobile backup data through a practical recovery workflow.",
-      caseStudy:
-        "Included here as historical continuity for the backup tooling work, showing how the recovery-focused interface evolved over time.",
-      tags: ["Legacy Tooling", "iOS Backups", "Recovery Workflow"],
-      demo: { label: "Project Preview", href: withBasePath("/portfolio-assets/projects/ibackup-legacy/ibackup-legacy.gif") },
-      images: [
-        {
-          src: withBasePath("/portfolio-assets/projects/ibackup-legacy/ibackup-legacy.gif"),
-          alt: "Animated preview of the iBackup Legacy interface",
-        },
-      ],
-      detailTitle: "Earlier recovery tooling that informed later desktop workflows",
-      detailPoints: [
-        "Represents an earlier phase of the backup management tooling before the current interface and workflow refinements.",
-        "Shows continued iteration around data browsing, extraction, and restore operations in a recovery context.",
-        "Useful as a supporting project because it makes the evolution of the tooling more concrete.",
+        "I designed the examiner view around a question I ask at the bench. If a timestamp looks wrong, how quickly can I find the original value?",
+        "The companion guide walks through finding a conversation, checking the underlying record and exporting the evidence an examiner needs.",
+        "I created The Last Exhibition as a seven-question training case. The short exercise below uses fictional messages to explore what a phone can tell us about a planned meeting.",
       ],
     },
     {

@@ -14,11 +14,11 @@ export function HeroSection({ content }: HeroSectionProps) {
           muted
           loop
           playsInline
-          preload="auto"
+          preload="metadata"
           poster={content.heroBackgroundImage}
           aria-hidden="true"
         >
-          <source src={content.heroBackgroundVideo} type="video/mp4" />
+          <source media="(prefers-reduced-motion: no-preference)" src={content.heroBackgroundVideo} type="video/mp4" />
         </video>
       </div>
       <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(7,10,13,0.66)_0%,rgba(7,10,13,0.3)_38%,rgba(7,10,13,0.04)_100%)]" />
@@ -43,6 +43,12 @@ export function HeroSection({ content }: HeroSectionProps) {
               href={content.contact.resumeHref}
             >
               Download Resume
+            </a>
+            <a
+              className="inline-flex items-center justify-center border border-[color:var(--color-border-strong)] px-6 py-3 text-sm font-semibold text-white transition hover:border-[color:var(--color-accent)] hover:text-[color:var(--color-accent)]"
+              href="#investigations"
+            >
+              AI &amp; forensic projects
             </a>
             <a
               className="inline-flex items-center justify-center border border-[color:var(--color-border-strong)] px-6 py-3 text-sm font-semibold text-white transition hover:border-[color:var(--color-accent)] hover:text-[color:var(--color-accent)]"

@@ -99,11 +99,11 @@ export const siteContent = {
       slug: "ios-backup-manager",
       name: "iOS Backup Manager",
       summary:
-        "Desktop recovery software for creating, browsing, extracting, and restoring iTunes-style backups with app-aware workflows.",
+        "I built this desktop application to browse iOS backups, trace messages to their database records and export selected evidence.",
       caseStudy:
-        "Built around real recovery and transfer work rather than generic backup browsing.",
-      tags: ["C#", "iOS Backups", "Data Recovery", "Desktop UI"],
-      github: { label: "GitHub", href: "https://github.com/mcampetta/iOSBackupManager" },
+        "The companion prototype site pairs a quick-start guide with The Last Exhibition, a fictional investigation. Try a short public version of the exercise in your browser.",
+      tags: ["iOS", "SQLite", "Tauri", "React", "TypeScript"],
+      demo: { label: "Try the training case", href: withBasePath("/#last-exhibition") },
       images: [
         {
           src: withBasePath("/portfolio-assets/projects/ios-backup-manager/backup-ui.png"),
@@ -114,11 +114,12 @@ export const siteContent = {
           alt: "iOS Backup Manager extraction interface showing selectable data categories and options",
         },
       ],
-      detailTitle: "Desktop recovery tooling shaped by real operator workflows",
+      detailTitle: "From a message to its source",
       detailPoints: [
-        "Designed around backup creation, comparison, extraction, and restore tasks that need to be practical under real technical constraints.",
-        "Structured the interface so important backup context remains visible while detailed actions stay accessible.",
-        "Used software to make data recovery tasks more repeatable and less dependent on ad hoc manual handling.",
+        "The earlier desktop interface shown here grew out of backup and restore work. The newer prototype adds an examiner view for checking how a record was interpreted.",
+        "In the prototype guide, I start with a message. Find the conversation, open the source row where available, then compare the raw timestamp with the displayed time.",
+        "For The Last Exhibition, I created a fictional phone extraction and seven questions. Participants document their sources and explain what the phone cannot tell them.",
+        "The public exercise uses rewritten messages. The full prototype and training package remain private.",
       ],
     },
     {
